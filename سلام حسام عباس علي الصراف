@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="سلام حسام عباس علي الصراف - رئيس مهندسين ومدرب معتمد في شركة الخطوط الجوية العراقية">
+    <meta name="keywords" content="سلام حسام عباس علي الصراف, رئيس مهندسين, الخطوط الجوية العراقية, الطيران, السلامة الجوية, تدريب">
+    <title>سلام حسام عباس علي الصراف</title>
+    <style>
+        body {
+            font-family: "Arial", sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            direction: rtl;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 25px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h1 {
+            text-align: center;
+            color: #0d47a1;
+        }
+        h2 {
+            color: #1565c0;
+            margin-top: 25px;
+        }
+        p {
+            margin: 10px 0;
+        }
+        ul {
+            margin: 10px 0 20px 20px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>سلام حسام عباس علي الصراف</h1>
+        <p><strong>المسمى الوظيفي:</strong> رئيس مهندسين</p>
+        <p><strong>جهة العمل:</strong> شركة الخطوط الجوية العراقية</p>
+        <p><strong>الوظيفة الحالية:</strong> مدرب معتمد من قبل قسم السلامة الجوية / سلطة الطيران المدني العراقي</p>
+        <p><strong>الخبرة العملية:</strong> يعمل في شركة الخطوط الجوية العراقية منذ عام 2007، وشغل مناصب إدارية وفنية عديدة منها:</p>
+        <ul>
+            <li>مسؤول نظام المغادرة الآلي</li>
+            <li>مساعد المدير العام للشؤون التجارية</li>
+        </ul>
+        <p>يعتبر من أكفأ الموظفين الفنيين في الشركة ولديه سيرة ذاتية كبيرة ومميزة في مجالات التدريب والإدارة الفنية.</p>
+
+        <h2>مجالات التدريب</h2>
+        <p>سلام حسام عباس علي الصراف يقوم بتدريب مجموعة من الاختصاصات النادرة والمهمة، وتشمل:</p>
+        <ul>
+            <li>نظام المغادرة الآلي</li>
+            <li>خدمات المسافرين</li>
+            <li>الخدمات الأرضية</li>
+            <li>لغة الطيران</li>
+            <li>اللغة الإنجليزية</li>
+        </ul>
+
+        <div class="footer">
+            © 2026 سلام حسام عباس علي الصراف - كل الحقوق محفوظة
+        </div>
+    </div>
+</body>
+</html>
